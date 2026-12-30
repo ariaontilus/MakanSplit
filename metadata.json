@@ -1,0 +1,6 @@
+{
+  "name": "MakanSplit",
+  "description": "Smart Malaysian bill splitting with itemized SST & service charge calculation, friend crew tracking, and DuitNow QR settlements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
